@@ -1,0 +1,164 @@
+#-----------------#
+{
+    "id": "collar",
+    "type": "rastreo",
+    "pasos": {"type": "Integer", "value": 34},
+    "actividad": {"type": "Float", "value": 1.4},
+    "bateria": {"type": "Integer", "value": 93},
+    "lat": {"type": "Float", "value": 39.56216745382097},
+    "lon": {"type": "Float", "value": -0.4937996967659001}
+}
+
+#-----------------#
+{
+    "id": "dron",
+    "type": "rastreo",
+    "resolucion": {"type": "Integer", "value": 6},
+    "altura": {"type": "Float", "value": 10.6},
+    "bateria": {"type": "Integer", "value": 76},
+    "lat": {"type": "Float", "value": 39.56286928893379},
+    "lon": {"type": "Float", "value": -0.49343368289240976}
+}
+
+#-----------------#
+{
+    "id": "sensor1",
+    "type": "Sensores",
+    "temperatura": {"type": "Float", "value": 23.4},
+    "humedad": {"type": "Float", "value": 12.8},
+    "alerta": {"type": "Boolean", "value": false},
+    "lat": {"type": "Float", "value": 39.56304283235712},
+    "lon": {"type": "Float", "value": -0.49398404034757934}
+}
+
+#-----------------#
+{
+    "id": "sensor2",
+    "type": "Sensores",
+    "agua": {"type": "Float", "value": 2.34},
+    "registro": {"type": "Integer", "value": 9},
+    "alerta": {"type": "Boolean", "value": false},
+    "lat": {"type": "Float", "value": 39.56192066541043},
+    "lon": {"type": "Float", "value": -0.4942223054378229}
+}
+
+#-----------------#
+{
+    "id": "sensor3",
+    "type": "Sensores",
+    "co2": {"type": "Integer", "value": 467},
+    "particulas": {"type": "Float", "value": 25.6},
+    "conectividad": {"type": "Boolean", "value": true},
+    "lat": {"type": "Float", "value": 39.56269309057063},
+    "lon": {"type": "Float", "value": -0.4941331566485022}
+}
+
+#-----------------#
+{
+    "id": "alarma",
+    "type": "seguridad",
+    "intrusiones": {"type": "Integer", "value": 2},
+    "estado": {"type": "Boolean", "value": true},
+    "camaras": {"type": "Boolean", "value": true},
+    "lat": {"type": "Float", "value": 39.56180308386576},
+    "lon": {"type": "Float", "value": -0.4944293675544568}
+}
+
+#-----------------#
+{
+    "id": "iden",
+    "type": "seguridad",
+    "numero": {"type": "Integer", "value": 120702},
+    "rango": {"type": "Float", "value": 6.4},
+    "estado": {"type": "Boolean", "value": true},
+    "lat": {"type": "Float", "value": 39.562419202326056},
+    "lon": {"type": "Float", "value": -0.49487538349618763}
+}
+
+#-----------------#
+{
+    "id": "puertas",
+    "type": "seguridad",
+    "autorizados": {"type": "Integer", "value": 25},
+    "registro": {"type": "Integer", "value": 31},
+    "estado": {"type": "Boolean", "value": false},
+    "lat": {"type": "Float", "value": 39.56211191279225},
+    "lon": {"type": "Float", "value": -0.49359255949267076}
+}
+
+#-----------------#
+{
+    "id": "disp",
+    "type": "alimentacion",
+    "programacion": {"type": "Boolean", "value": true},
+    "porcion": {"type": "Float", "value": 120.5},
+    "sensor": {"type": "Boolean", "value": false},
+    "lat": {"type": "Float", "value": 39.56274953008654},
+    "lon": {"type": "Float", "value": -0.4937638954477738}
+}
+
+#-----------------#
+{
+    "id": "monitor",
+    "type": "registro",
+    "actividad": {"type": "Float", "value": 15.9},
+    "bluetooth": {"type": "Boolean", "value": false},
+    "registro": {"type": "Boolean", "value": true},
+    "lat": {"type": "Float", "value": 39.56337210213149},
+    "lon": {"type": "Float", "value": -0.4945152353695489}
+}
+
+#-----------------#
+{
+    "id": "sonido",
+    "type": "registro",
+    "frecuencia": {"type": "Integer", "value": 54000},
+    "anomalia": {"type": "Boolean", "value": true},
+    "analisis": {"type": "Boolean", "value": true},
+    "lat": {"type": "Float", "value": 39.56242860202727},
+    "lon": {"type": "Float", "value": -0.4940766913342491}
+}
+
+#-----------------#
+{
+    "id": "salud",
+    "type": "registro",
+    "temperatura": {"type": "Float", "value": 26.3},
+    "pulsaciones": {"type": "Integer", "value": 106},
+    "alerta": {"type": "Boolean", "value": true},
+    "lat": {"type": "Float", "value": 39.56276827977372},
+    "lon": {"type": "Float", "value": -0.4946787773001962}
+}
+
+#-----------------#
+{
+    "id": "energia",
+    "type": "registro",
+    "consumo": {"type": "Float", "value": 148.73},
+    "eficiencia": {"type": "Boolean", "value": true},
+    "renovable": {"type": "Boolean", "value": true},
+    "lat": {"type": "Float", "value": 39.56198086570226},
+    "lon": {"type": "Float", "value": -0.4944437472420576}
+}
+
+#-----------------#
+{
+    "id": "peso",
+    "type": "registro",
+    "peso": {"type": "Float", "value": 26.68},
+    "animales": {"type": "Integer", "value": 5},
+    "monitor": {"type": "Boolean", "value": true},
+    "lat": {"type": "Float", "value": 39.56354859065296},
+    "lon": {"type": "Float", "value": -0.49419323686516874}
+}
+
+#-----------------#
+{
+    "id": "gestion",
+    "type": "registro",
+    "dispositivos": {"type": "Integer", "value": 21},
+    "usabilidad": {"type": "Float", "value": 77.8},
+    "integracion": {"type": "Boolean", "value": true},
+    "lat": {"type": "Float", "value": 39.56283643710706},
+    "lon": {"type": "Float", "value": -0.49360810857016955}
+}
